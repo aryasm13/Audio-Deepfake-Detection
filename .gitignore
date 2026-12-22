@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.pem
+kaggle.json
+
+# Raw audio and any locally downloaded data
+data/raw/
+data/AUDIO/
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Trained weights. models/best/ is committed on purpose (three small files);
+# the full 2 optimizer x 4 activation sweep is ~117 MB and stays local.
+models/sweep/
+*.h5
+*.ckpt
+
+# Transient inference output
+results/predictions/
+*.tmp
+temp_for_prediction.audio
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

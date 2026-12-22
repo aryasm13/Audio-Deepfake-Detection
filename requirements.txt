@@ -1,0 +1,19 @@
+# Only the third-party libraries the code in src/ actually imports.
+#
+# The pinned versions are the ones the recorded Colab run used (Python 3.12).
+# They come from the notebook output in notebooks/deepfake_audio_detection.ipynb
+# and from the scikit-learn version stamped into models/scaler.joblib.
+# Loading models/ with a different TensorFlow or scikit-learn version may warn
+# or fail, so these three are pinned exactly.
+tensorflow==2.19.0
+scikit-learn==1.6.1
+librosa==0.11.0
+joblib==1.5.2
+numpy==2.0.2
+
+# Used for tables, plots and the progress bar. The recorded run did not print
+# their versions, so they are left unpinned rather than pinned to a guess.
+pandas
+matplotlib
+seaborn
+tqdm
